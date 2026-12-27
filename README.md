@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1551-minimum-operations-to-make-array-equal](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [1688-count-of-matches-in-tournament](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1688-count-of-matches-in-tournament) |
+| [2396-strictly-palindromic-number](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2396-strictly-palindromic-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2769-find-the-maximum-achievable-number](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2894-divisible-and-non-divisible-sums-difference) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0344-reverse-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2396-strictly-palindromic-number](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2396-strictly-palindromic-number) |
 ## Greedy
 |  |
 | ------- |
@@ -161,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1476-subrectangle-queries](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1476-subrectangle-queries) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
