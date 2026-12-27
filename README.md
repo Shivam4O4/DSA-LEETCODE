@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0198-house-robber) |
 | [0238-product-of-array-except-self](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0238-product-of-array-except-self) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1470-shuffle-the-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1528-shuffle-string) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1221-split-a-string-in-balanced-strings) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 ## Hash Table
 |  |
 | ------- |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0771-jewels-and-stones) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 ## Recursion
 |  |
 | ------- |
