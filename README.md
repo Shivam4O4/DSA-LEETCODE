@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0238-product-of-array-except-self) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1310-xor-queries-of-a-subarray](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1310-xor-queries-of-a-subarray) |
 | [1470-shuffle-the-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1528-shuffle-string) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0238-product-of-array-except-self) |
+| [1310-xor-queries-of-a-subarray](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1310-xor-queries-of-a-subarray) |
 | [1480-running-sum-of-1d-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/0136-single-number) |
+| [1310-xor-queries-of-a-subarray](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1310-xor-queries-of-a-subarray) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Memoization
 |  |
