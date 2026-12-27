@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1310-xor-queries-of-a-subarray](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1310-xor-queries-of-a-subarray) |
 | [1470-shuffle-the-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1470-shuffle-the-array) |
+| [1476-subrectangle-queries](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1476-subrectangle-queries) |
 | [1480-running-sum-of-1d-array](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1528-shuffle-string](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1528-shuffle-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [1476-subrectangle-queries](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1476-subrectangle-queries) |
 | [1672-richest-customer-wealth](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1672-richest-customer-wealth) |
 ## Two Pointers
 |  |
@@ -146,4 +148,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1221-split-a-string-in-balanced-strings](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1221-split-a-string-in-balanced-strings) |
+## Design
+|  |
+| ------- |
+| [1476-subrectangle-queries](https://github.com/tarunng55-rgb/DSA-LEETCODE/tree/master/1476-subrectangle-queries) |
 <!---LeetCode Topics End-->
